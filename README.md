@@ -14,4 +14,4 @@ A dynamic retail analytics project designed to simulate real-world **Sales and D
 * **Data Source:** Raw retail dataset provided by Mo Chen.
 * **Original Creator:** You can find the creator on GitHub here: @mochen862
   
-*Note: Sheet tabs have been hidden. To view the raw data, pivot tables, and background processing, gp to FILE > OPTIONS > ADVANCED > DISPLAY OPTIONS for this workbook and check "SHOW SHEET TABS"*
+*Note: Sheet tabs have been hidden. To view the raw data, pivot tables, and background processing, go to FILE > OPTIONS > ADVANCED > DISPLAY OPTIONS for this workbook and check "SHOW SHEET TABS"*
